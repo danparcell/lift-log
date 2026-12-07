@@ -1,0 +1,6 @@
+﻿Lathe
+Build: 2026-12-07 (12) - gym places and equipment checklist
+Shown at the bottom of the Profile tab in the app.
+
+Open index.html in a browser. Edit index.html to make changes.
+Upload privacy-policy.html too (the App Store needs its web address).
