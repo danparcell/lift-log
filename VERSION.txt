@@ -1,5 +1,5 @@
-﻿Lathe
-Build: 2026-12-07 (12) - gym places and equipment checklist
+Lathe
+Build: 2026-12-07 (13) - gym places, equipment checklist, and gym photo scan (beta)
 Shown at the bottom of the Profile tab in the app.
 
 Open index.html in a browser. Edit index.html to make changes.
